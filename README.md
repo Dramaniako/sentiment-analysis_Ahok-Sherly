@@ -4,6 +4,10 @@ An end-to-end Python-based Natural Language Processing (NLP) data pipeline desig
 
 This repository showcases a modular architecture built to tackle the distinct linguistic complexities of Indonesian social media discourse, including aggressive structural slang, abbreviations, and word stemming.
 
+## *Result*
+<img width="3000" height="1800" alt="image" src="https://github.com/user-attachments/assets/56367921-50b2-4b74-ade8-e6b50a9ea4bc" />
+
+
 ---
 
 ## 🏗️ System Architecture Pipeline
@@ -11,14 +15,17 @@ This repository showcases a modular architecture built to tackle the distinct li
 The project follows a decoupling strategy, breaking the workflow down into four sequential, independent phases to ensure maintainability and processing clarity:
 
 [Phase 1: Data Acquisition] ──► Selenium & BeautifulSoup (Session Extraction via Chronological Feeds)
-│
+
 ▼
+
 [Phase 2: Preprocessing]     ──► Regex Cleaning, Slang Normalization Dictionary & Sastrawi Stemming
-│
+
 ▼
+
 [Phase 3: Sentiment Engine]  ──► Lexicon-Based Valency Matrix with Target Negation Logic
-│
+
 ▼
+
 [Phase 4: Visualization]     ──► Data Aggregation & Seaborn Multi-Class Distribution Dashboard
 
 ---
@@ -29,21 +36,21 @@ This project was built and validated on Windows using a virtual environment (`ve
 
 1. **Clone the repository:**
 ```bash
-   git clone [https://github.com/dramaniako/indonesian-political-sentiment.git](https://github.com/dramaniako/indonesian-political-sentiment.git)
+   git clone [https://github.com/Dramaniako/sentiment-analysis_Ahok-Sherly.git](https://github.com/Dramaniako/sentiment-analysis_Ahok-Sherly.git)
    cd indonesian-political-sentiment
-
+```
 2. **Initialize and activate your virtual environment:**
 ```bash
    python -m venv .venv
    .venv\Scripts\Activate.ps1
-
+```
 3. **Install dependencies:**
 ```bash
    pip install -r requirements.txt
-
+```
 4. **Configure Local Environment Credentials:**
 - Copy the template: cp config.json.example config.json
-- Open config.json and insert your active browser X auth_token session cookie. (Note: config.json is strictly ignored by version control to protect account privacy).
+- Open config.json and insert your active browser X auth_token session cookie.
 
 ---
 
@@ -62,7 +69,7 @@ python analyze_sentiment.py
 
 # Step 4: Render distribution graphs
 python visualize_sentiment.py```
-
+```
 ---
 
 ## 📊 Evaluation & Critical Analytical Nuance
@@ -94,6 +101,7 @@ git init
 git add .
 git commit -m "Initial commit: complete Indonesian sentiment pipeline"
 # Link your remote repository and push
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git remote add origin https://github.com/Dramaniako/sentiment-analysis_Ahok-Sherly.git
 git branch -M main
 git push -u origin main
+```
