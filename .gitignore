@@ -1,0 +1,13 @@
+# Ignore python virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore personal configuration / hidden tokens
+config.json
+.env
+
+# Ignore scraped datasets (keeps repository light and avoids privacy issues)
+raw_indonesian_sentiment_*.csv
+cleaned_indonesian_sentiment.csv
+scored_indonesian_sentiment.csv
